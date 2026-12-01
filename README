@@ -1,0 +1,6 @@
+The project is a SwiftUI posts screen using the free JSONPlaceholder API, which needs no key. The video https://youtu.be/mq8kPWeUB28 covers these topics:
+
+Model and networking: the Post model and the service protocol, with its async/await implementation.
+ViewModel: a single load-state enum and a search filter.
+View: the view, with dependency injection at the app root.
+Tests: unit tests with a mock service.
